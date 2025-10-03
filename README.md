@@ -32,6 +32,10 @@ Roadrunner's key features include:
     - Supports step chaining using outputs from previous steps (e.g., `{{outputs.variable_name}}`).
     - Manages a `taskContext` for output storage.
     - Supports LLM-based evaluation of step outputs (`evaluationPrompt`) with configurable recovery actions like re-prompting (`reprompt_step_llm`), refining, or retrying.
+- **Agentic Arbitration Engine (`roadrunner.js`):**
+    - Provides a standalone coordinator that collects structured responses from multiple logic agents or models receiving the same input.
+    - Applies configurable confidence thresholds, per-agent weighting, and inter-agent influence flags (e.g., `endorse`, `oppose`, `veto`) to determine the preferred proposal or trigger fallbacks.
+    - Persists every arbitration run to `logs/roadrunner/`, capturing the full decision trail for auditing or replay.
 - **Filesystem Integration (`fsAgent.js`):**
     - Performs file operations (create, read, update, delete, tree view) primarily within `roadrunner/output/`, with safety guardrails and backups.
 - **Git Automation (`gitAgent.js`):**
