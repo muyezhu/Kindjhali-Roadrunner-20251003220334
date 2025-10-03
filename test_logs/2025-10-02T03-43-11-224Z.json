@@ -1,0 +1,33 @@
+{
+  "input": "Test input",
+  "inputID": "test-1",
+  "timestamp": "2025-10-02T03:43:11.224Z",
+  "responses": [
+    {
+      "agent": "agent-1",
+      "proposal": "proposal-1",
+      "confidence": 0.8,
+      "flags": [],
+      "timestamp": "2025-10-02T03:43:11.222Z"
+    },
+    {
+      "agent": "agent-2",
+      "proposal": "proposal-2",
+      "confidence": 0.6,
+      "flags": [],
+      "timestamp": "2025-10-02T03:43:11.223Z"
+    }
+  ],
+  "selected": "proposal-1",
+  "selectedAgent": "agent-1",
+  "selectedConfidence": 0.8,
+  "justification": "High confidence, significantly higher than alternatives",
+  "evaluationMetrics": {
+    "totalResponses": 2,
+    "averageConfidence": 0.7,
+    "confidenceRange": {
+      "min": 0.6,
+      "max": 0.8
+    }
+  }
+}

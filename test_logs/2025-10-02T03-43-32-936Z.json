@@ -1,0 +1,33 @@
+{
+  "input": "Quick test",
+  "inputID": "cc460bdb-45ac-45a5-b2c9-6982c143c354",
+  "timestamp": "2025-10-02T03:43:32.936Z",
+  "responses": [
+    {
+      "agent": "A",
+      "proposal": "Option A",
+      "confidence": 0.7,
+      "flags": [],
+      "timestamp": "2025-10-02T03:43:32.936Z"
+    },
+    {
+      "agent": "B",
+      "proposal": "Option B",
+      "confidence": 0.9,
+      "flags": [],
+      "timestamp": "2025-10-02T03:43:32.936Z"
+    }
+  ],
+  "selected": "Option B",
+  "selectedAgent": "B",
+  "selectedConfidence": 0.9,
+  "justification": "Very high confidence, significantly higher than alternatives",
+  "evaluationMetrics": {
+    "totalResponses": 2,
+    "averageConfidence": 0.8,
+    "confidenceRange": {
+      "min": 0.7,
+      "max": 0.9
+    }
+  }
+}
